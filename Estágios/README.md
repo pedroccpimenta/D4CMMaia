@@ -40,6 +40,8 @@ This is a compilation of the Reports produced in Projects / Curricular Internshi
    - David Codêço, Agrupamento de Escolas do Castêlo da Maia, [FORMAÇÃO EM CONTEXTO DE TRABALHO](Relatório%20Estágio%20David%20Codêço.pdf)
    - Jorge Ávila, Agrupamento de Escolas do Castêlo da Maia, [FORMAÇÃO EM CONTEXTO DE TRABALHO](Relatório%20de%20Estágio%20Jorge%20Avila.pdf)
    - Margarida Monteiro, Agrupamento de Escolas do Castêlo da Maia, [FORMAÇÃO EM CONTEXTO DE TRABALHO](Relatório%20de%20Estágio%20Margarida%20Monteiro.pdf)
+   - Bruno Coutinho Pereira, Bruno Rafael Granja Alves, Carlos Ferreira Marta Carreira da Costa, Luís Filipe Gonçalves Fernandes, "Projecto Integrador", [Agregação de dados de múltiplas fontes] (PE01.pdf)
+   - Gonçalo Carvalho, Gonçalo Sousa, Lucas Alfonsi, Miguel Sousa, "Projecto Integrador", [Database Optimization](PE02.pdf)
    - Fábio Cunha Morais, Faculdade de Engenharia da Universidade do Porto [Development of an Open Data Portal and a Data Space Platform for Maia’s Municipality Data Lake](https://repositorio-aberto.up.pt/handle/10216/169236)
 
 PCP, 24/09/2025
