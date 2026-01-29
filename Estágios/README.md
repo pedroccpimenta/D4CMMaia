@@ -44,4 +44,7 @@ This is a compilation of the Reports produced in Projects / Curricular Internshi
    - Gonçalo Carvalho, Gonçalo Sousa, Lucas Alfonsi, Miguel Sousa, "Projecto Integrador", [Database Optimization](PE02.pdf)
    - Fábio Cunha Morais, Faculdade de Engenharia da Universidade do Porto [Development of an Open Data Portal and a Data Space Platform for Maia’s Municipality Data Lake](https://repositorio-aberto.up.pt/handle/10216/169236)
 
-PCP, 24/09/2025
+- 2026 
+   - Rodrigo Mendes, Faculdade de Ciências da Universidade do Porto, [RodrigoMendes - Data (re)conciliation Pipelines de Auditoria e Harmonização de Dados Municipais](RodrigoMendes%20-%20Data%20(re)conciliation%20Pipelines%20de%20Auditoria%20e%20Harmonização%20de%20Dados%20Municipais.pdf)
+
+PCP, 29/01/2026
