@@ -46,5 +46,6 @@ This is a compilation of the Reports produced in Projects / Curricular Internshi
 
 - 2026 
    - Rodrigo Mendes, Faculdade de Ciências da Universidade do Porto, [RodrigoMendes - Data (re)conciliation Pipelines de Auditoria e Harmonização de Dados Municipais](RodrigoMendes%20-%20Data%20(re)conciliation%20Pipelines%20de%20Auditoria%20e%20Harmonização%20de%20Dados%20Municipais.pdf)
+   - Maria Baltar, Faculdade de Ciências da Universidade do Porto, [Maria Baltar - Benchmarking of different cloud services](Maria%20Baltar%20-%20Benchmarking%20of%20different%20cloud%20services.pdf)
 
-PCP, 29/01/2026
+PCP, 30/01/2026
