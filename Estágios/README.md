@@ -49,7 +49,7 @@ This is a compilation of the Reports produced in Projects / Curricular Internshi
    - Maria Baltar, Faculdade de Ciências da Universidade do Porto, [Maria Baltar - Benchmarking of different cloud services](Maria%20Baltar%20-%20Benchmarking%20of%20different%20cloud%20services.pdf)
    - Roberto Pereira, Faculdade de Ciências da Universidade do Porto, [Roberto Pereira - Development and maintenance of data ingestion pipelines from data files](RobertoPereira_Development%20and%20maintenance%20of%20data%20ingestion%20pipelines%20from%20data%20files_7_7_2026.pdf)
    - Xavier Kooijman, Escola Superior de Media Artes e Design (ESMAD), Instituto Politécnico do Porto, [Sistema de ingestão de dados](Xavier%20Kooijman.pdf)
-   - Rafael Colónia, Licenciatura em Ciência da Informação, FLUP, [Conciliação de dados de fontes distintas](RafaelColonia.pdf)
+   - Rafael Colónia, Licenciatura em Ciência da Informação, FLUP, ( [Conciliação de dados de fontes distintas](RafaelColonia.pdf) , [Versão 2](RafaelColonia_Relatorio.pdf) )
    - André Siqueira, Henrique Perry Sampaio Afonso Simonella, José Maurício Mota Bastos, Tiago Miguel da Costa Oliveira, "Projecto Integrador", Licenciatura em Engenharia Informática e Computação, [Data Lake 5-B](Projecto%20Integrador%20-%20Datalake5b.pdf)
    - Inês Silva, InforPreparação,[Relatório de Estágio](Inês%20Silva%20-%20Relatório%20de%20Estágio.pdf)
    - Ana Catarina Carvalho, Escola Superior de Media Artes e Design (ESMAD), Instituto Politécnico do Porto, [Sistema de Recolha e Ingestão de Dados](Relatório_v4_AnaCarvalho.pdf)
